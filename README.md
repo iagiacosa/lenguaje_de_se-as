@@ -10,11 +10,11 @@ Sistema de visión por computadora y aprendizaje automático desarrollado en **P
 * **`modelo_señas.pkl`**: modelo ya entrenado listo para realizar inferencia sin necesidad de reentrenar.
 * **`detectar_en_vivo.py`**: carga `modelo_señas.pkl`, captura video en tiempo real y muestra la predicción de la seña en pantalla.
 
-## Tecnologías utilizadas
+## Tecnologías usadas
 
-* **Lenguaje:** Python 3
+* **Lenguaje:** Python
 * **Visión por Computadora:** OpenCV, MediaPipe
-* **Machine Learning y Datos:** Scikit-Learn, NumPy, Pandas
+* **Machine Learning** Scikit-Learn, NumPy, Pandas
 
 ## Cómo ejecutarlo
 
